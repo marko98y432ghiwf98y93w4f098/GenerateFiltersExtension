@@ -13,6 +13,7 @@ public class form3 : form2
     protected void init()
     {
         this.MouseWheel += fMouseWheel;
+        this.MouseDown += fMouseDown;
         this.xScale();
     }
 
@@ -31,12 +32,13 @@ public class form3 : form2
         }
 
 
-        var xs = this.xControl().s.xs[1];
+        var c = this.xControl();
+        var xs = c.s.xs[1];
         if (e.Delta > 0)
-            this.xControl().s.xs[1] *= x2;
+            c.s.xs[1] *= x2;
         else
-            this.xControl().s.xs[1] *= x21;
-        if (!this.xScale(null, System.Windows.Forms.Cursor.Position)) this.xControl().s.xs[1] = xs;
+            c.s.xs[1] *= x21;
+        if (!this.xScale(null, System.Windows.Forms.Cursor.Position)) c.s.xs[1] = xs;
     }
 
     protected void fMouseDown(object sender, MouseEventArgs e)

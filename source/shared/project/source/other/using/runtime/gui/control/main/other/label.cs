@@ -93,6 +93,24 @@ namespace u.forms.control
 
 
 
+        public override string Text
+        {
+            get => base.Text;
+
+            set
+            {
+                base.Text = value;
+                this.xSize();
+            }
+        }
+
+
+
+
+
+
+
+
 
 
 
@@ -205,6 +223,7 @@ namespace u.forms.control
 
 
 
+
 namespace u.forms
 {
     public static partial class xCommon
@@ -214,7 +233,7 @@ namespace u.forms
             if (x == null) return;
             string x2 = x.Text;
             var a = x.xControl().a;
-            
+
 
 
 
@@ -286,7 +305,7 @@ namespace u.forms
 
 
 
-            
+
             a.s = x3.xSize();
         }
     }

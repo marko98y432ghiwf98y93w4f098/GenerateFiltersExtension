@@ -28,6 +28,8 @@ namespace extension
         {
             InitializeComponent();
             textBoxResult.TabStop = false;
+            tabPageGenerate.MouseDown += fMouseDown;
+            tabPageOther.MouseDown += fMouseDown;
 
             {
                 var x = this.xControl();
@@ -165,7 +167,7 @@ namespace extension
                     if (!Directory.Exists(textBoxIn.Text)) throw new("in dir is not valid");
                 if (!Directory.Exists(textBoxRootDir.Text)) throw new("root dir is not valid");
                 if (checkBoxRootFilter.Checked)
-                    if (!dirToFilter.ProjectData.Data.filterCheck(textBoxRootFilter.Text)) throw new("root filter is not valid");
+                    if (!dirToFilter.data.data2.@out.filterCheck(textBoxRootFilter.Text)) throw new("root filter is not valid");
             }
             catch (Exception e2)
             {
@@ -245,11 +247,11 @@ namespace extension
 
 
 
-        public dirToFilter.ProjectData p;
+        public dirToFilter.work2 w;
         private void buttonCalculateFiltersDeleteAllClick(object sender, EventArgs e)
         {
-            dirToFilter.filters2.filtersDeleteAll(p.p.p);
-            p.f.filesGet(p);
+            dirToFilter.work2.filtersDeleteAll(w.p.p.p);
+            w.f.fGet(w.p);
         }
     }
 }

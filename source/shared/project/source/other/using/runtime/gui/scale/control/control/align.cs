@@ -2,129 +2,59 @@
 using System.Drawing;
 using System.Windows.Forms;
 
-namespace u.forms.scale.control
+namespace u.forms.scale.control;
+
+
+
+
+
+
+
+public partial class control
 {
-
-
-
-
-
-
-    public partial class control
+    public class position
     {
-        public class position
+        public Control c;
+
+        public class align
         {
-            public Control c;
+            public enum a { l, m, r };
+            public a x;
+            public a y;
 
-            public class align
+
+
+
+
+
+
+
+            public Size size(Size x2)
             {
-                public enum a { l, m, r };
-                public a x;
-                public a y;
+                Point x = new();
+                var x3 = x2.xMul(0.5);
 
-
-
-
-
-
-
-
-                public Size size(Size x2)
+                x.X = this.x switch
                 {
-                    Point x = new();
-                    var x3 = x2.xMul(0.5);
+                    align.a.m => x3.Width,
+                    align.a.r => x2.Width,
+                    _ => x.X,
+                };
 
-                    x.X = this.x switch
-                    {
-                        align.a.m => x3.Width,
-                        align.a.r => x2.Width,
-                        _ => x.X,
-                    };
-
-                    x.Y = this.y switch
-                    {
-                        align.a.m => x3.Height,
-                        align.a.r => x2.Height,
-                        _ => x.Y,
-                    };
-
-                    return (Size)x;
-                }
-
-
-
-            }
-            public align a = new();
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-            public Point l
-            {
-                get => c.Location + a.size(c.Size);
-
-                set => c.Location = value - a.size(c.Size);
-            }
-
-
-
-
-
-
-
-
-
-
-            public Size s
-            {
-                get => (c is Form c3) ? c3.Size : c.Size;
-
-                set
+                x.Y = this.y switch
                 {
-                    c.Location = this.l - a.size(value);
+                    align.a.m => x3.Height,
+                    align.a.r => x2.Height,
+                    _ => x.Y,
+                };
 
-
-                    if (c is Form c2)
-                        c2.Size = value;
-                    else
-                        c.Size = value;
-                }
+                return (Size)x;
             }
 
 
 
+        }
+        public align a = new();
 
 
 
@@ -132,14 +62,83 @@ namespace u.forms.scale.control
 
 
 
-            public Size s2
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        public Point l
+        {
+            get => c.Location + a.size(c.Size);
+
+            set => c.Location = value - a.size(c.Size);
+        }
+
+
+
+
+
+
+
+
+
+
+        public Size s
+        {
+            get => (c is Form c3) ? c3.Size : c.Size;
+
+            set
             {
-                get => (c is Form c4) ? c4.ClientSize : c.ClientSize;
+                c.Location = this.l - a.size(value);
 
-                //set;
+
+                if (c is Form c2)
+                    c2.Size = value;
+                else
+                    c.Size = value;
             }
         }
-        public position a = new();
-    }
 
+
+
+
+
+
+
+
+
+
+        public Size s2
+        {
+            get => (c is Form c4) ? c4.ClientSize : c.ClientSize;
+
+            //set;
+        }
+    }
+    public position a = new();
 }
+

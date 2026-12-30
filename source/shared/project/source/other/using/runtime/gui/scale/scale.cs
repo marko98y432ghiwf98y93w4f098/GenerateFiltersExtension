@@ -10,7 +10,7 @@ namespace u.forms.scale
     {
         private static void f4(Control c, Action<Control> f)
         {
-            IContainer f3(object x) => (IContainer)x.GetType().GetField("components", System.Reflection.BindingFlags.GetField | System.Reflection.BindingFlags.DeclaredOnly | System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Instance)?.GetValue(x);
+            IContainer f3(object x) => (IContainer)x.GetType().GetField("components", /*System.Reflection.BindingFlags.GetField |*/ System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.DeclaredOnly | System.Reflection.BindingFlags.Instance)?.GetValue(x);
 
 
             foreach (Control c2 in c.Controls)          //controls
@@ -457,7 +457,26 @@ namespace u          //extensions
         //public static double xDpiD(this Control x, Control x2 = null) { f(x2); return u.forms.dpi.f.d(x); }
 
 
+        extension(Control x)
+        {
+            public double xScaleValue
+            {
+                get
+                {
+                    var x2 = x.xControl();
+                    return x2.s.xs[1];
+                }
 
+                set
+                {
+                    var x2 = x.xControl();
+                    x2.s.xs[1] = value;
+                    //x2.init1();
+                    x.xScale();
+                }
+            }
+        
+        }
 
 
 

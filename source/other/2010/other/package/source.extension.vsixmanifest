@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Vsix xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" Version="1.0.0" xmlns="http://schemas.microsoft.com/developer/vsx-schema/2010">
 	<Identifier Id="VisualStudioCppExtensions.Company.5fdbeaec-89c7-4773-997c-f46757c67a34">
-		<Version>1.7.2</Version>
+		<Version>1.8.0</Version>
 		<Locale>1033</Locale>
 		<Author>Stephane Molina</Author>
 		

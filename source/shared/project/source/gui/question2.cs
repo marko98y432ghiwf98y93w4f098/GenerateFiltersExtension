@@ -12,7 +12,7 @@ using u.forms.control.form;
 
 namespace extension
 {
-    public partial class formQuestionFtd : form3
+    public partial class formQuestion2 : form3
     {
         public enum Result
         {
@@ -24,10 +24,9 @@ namespace extension
 
 
 
-        public formQuestionFtd()
+        public formQuestion2()
         {
             InitializeComponent();
-            int x = this.Height;
             MinimumSize = new Size(Width, Height);
             MaximumSize = new Size(Width * 10, Height);
             init();
@@ -84,5 +83,12 @@ namespace extension
             this.Close();
             return true;
         }
+
+        private void groupBoxQuestion_Enter(object sender, EventArgs e)
+        {
+
+        }
+
+        
     }
 }

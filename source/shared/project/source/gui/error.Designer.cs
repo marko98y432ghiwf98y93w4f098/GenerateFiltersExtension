@@ -59,7 +59,6 @@
             MinimumSize = new System.Drawing.Size(200, 100);
             Name = "formError";
             Text = "error";
-            MouseDown += fMouseDown;
             ResumeLayout(false);
         }
 

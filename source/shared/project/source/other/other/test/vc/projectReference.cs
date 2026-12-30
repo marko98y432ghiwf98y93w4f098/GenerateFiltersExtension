@@ -3,7 +3,7 @@ using System.ComponentModel.Design;
 using Microsoft.VisualStudio.Shell;
 using Microsoft.VisualStudio.Shell.Interop;
 using Microsoft.VisualStudio.VCProjectEngine;
-using Microsoft.Internal.VisualStudio.PlatformUI;
+//using Microsoft.Internal.VisualStudio.PlatformUI;
 using EnvDTE;
 using System.Collections.Generic;
 using System.IO;
@@ -15,43 +15,37 @@ using System.Linq;
 
 
 
-namespace extension
+namespace extension;
+
+public partial class test
 {
-    public partial class test
+
+
+
+
+
+
+
+    public static void vcProjectReference()
     {
 
+        //references
+        //VCProject.ReferencesConsumableByDesigners
 
+        //Kind   =?   ActiveX, Assembly, Project, Sdk, Web, WinRT, File
+        //ReferencedProject
+        //FullPath
+        //identity   [shared - fullPath, project - guid]
 
-
-
-
-
-        public static void vcProjectReference()
-        {
-
-            //references
-            //VCProject.ReferencesConsumableByDesigners
-
-            //Kind   =?   ActiveX, Assembly, Project, Sdk, Web, WinRT, File
-            //ReferencedProject
-            //FullPath
-            //identity   [shared - fullPath, project - guid]
-
-            //enum   VCReferenceType   KInd
-            //VCSharedProjectReference   32
-            //VCProjectReference   4
-
-
-        }
-
-
-        
-
-
+        //enum   VCReferenceType   KInd
+        //VCSharedProjectReference   32
+        //VCProjectReference   4
 
 
     }
 
+
+    
 
 
 

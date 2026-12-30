@@ -260,7 +260,6 @@ namespace extension
             Icon = (System.Drawing.Icon)resources.GetObject("$this.Icon");
             MaximizeBox = false;
             Name = "formQuestion";
-            MouseDown += fMouseDown;
             groupBoxQuestion.ResumeLayout(false);
             ResumeLayout(false);
             PerformLayout();

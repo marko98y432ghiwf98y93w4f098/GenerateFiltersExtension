@@ -3,6 +3,33 @@
 
 
 
+/*if (VsShellUtilities.ShowMessageBox(this.packageIServiceProvider,
+                                            string.Format("Generate filter per folder for '{0}'?\nExisting filters will be erased", project.UniqueName),
+                                            string.Empty,
+                                            OLEMSGICON.OLEMSGICON_WARNING,
+                                            OLEMSGBUTTON.OLEMSGBUTTON_OKCANCEL,
+                                            OLEMSGDEFBUTTON.OLEMSGDEFBUTTON_FIRST) == Microsoft.Internal.VisualStudio.PlatformUI.DialogResult.Cancel)
+            return;*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 //items
 /*private static IEnumerable<ProjectItem> items(ProjectItem i)
 {
